@@ -1,0 +1,33 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local runtime/download artifacts
+.runtime/
+
+# IDE settings
+.idea/
+
+# Spark local state
+.spark/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Project data and generated outputs
+data/raw/
+data/ods/
+data/dwd/
+data/dws/
+reports/*.csv
+outputs/
+*.download
+
+# Local project documentation and generated teaching assets
+*.docx
+~$*
+scripts/build_teaching_plan.py

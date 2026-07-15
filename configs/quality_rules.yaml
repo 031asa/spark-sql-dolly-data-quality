@@ -1,0 +1,63 @@
+score:
+  initial: 100
+  minimum: 0
+  maximum: 100
+
+grades:
+  A: 90
+  B: 75
+  C: 60
+
+categories:
+  valid:
+    - open_qa
+    - general_qa
+    - classification
+    - closed_qa
+    - brainstorming
+    - information_extraction
+    - summarization
+    - creative_writing
+  context_required:
+    - closed_qa
+    - information_extraction
+    - summarization
+  short_response_exempt:
+    - classification
+
+rules:
+  instruction_length:
+    very_short_max: 4
+    short_max: 14
+    normal_max: 300
+    long_max: 2000
+    deductions:
+      very_short: 20
+      short: 10
+      long: 5
+      extreme: 10
+
+  response_length:
+    very_short_max: 4
+    short_max: 14
+    normal_max: 3000
+    long_max: 8000
+    deductions:
+      very_short: 20
+      short: 10
+      long: 5
+      extreme: 10
+
+  context_length:
+    very_short_max: 19
+    normal_max: 8000
+    long_max: 15000
+    deductions:
+      missing_required: 35
+      very_short: 10
+      long: 5
+      extreme: 10
+
+  source_duplicate:
+    deduction: 0
+    flag_only: true
